@@ -46,13 +46,13 @@ pre_mortem_ledger/
 
 ## External dependencies
 
-- `pydantic >= 2.6` — schema validation.
-- `pyyaml >= 6.0` — YAML I/O for positions, rubric, and pre-mortem
+- `pydantic >= 2.6`: schema validation.
+- `pyyaml >= 6.0`: YAML I/O for positions, rubric, and pre-mortem
   front-matter.
-- `jsonschema >= 4.21` — JSON Schema validation in
+- `jsonschema >= 4.21`: JSON Schema validation in
   `scripts/validate_premortem_schema.py` and the schema round-trip
   test.
-- `pytest`, `pytest-cov`, `ruff` — dev-only; declared under
+- `pytest`, `pytest-cov`, `ruff`: dev-only; declared under
   `[dependency-groups]` so `python -m uv sync` picks them up.
 
 ## Out of scope

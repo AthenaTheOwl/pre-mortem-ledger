@@ -1,4 +1,4 @@
-# Status — Pre-Mortem Ledger
+# Status: Pre-Mortem Ledger
 
 Cut: v0.1, recorded 2026-06-22.
 

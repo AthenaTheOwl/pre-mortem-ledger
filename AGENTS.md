@@ -1,4 +1,4 @@
-# AGENTS.md — pre-mortem-ledger
+# AGENTS.md: pre-mortem-ledger
 
 Operating contract for AI agents working in this repo. Conventions match
 the rest of the portfolio so an agent already trained on

@@ -1,4 +1,4 @@
-# Spec 0002 — Design
+# Spec 0002: Design
 
 ## Goal of this cut
 
@@ -74,7 +74,7 @@ breaks the venv.
 | `retired` | Context changed enough that the mode no longer applies. |
 
 `observed` is the status the user is watching for: it is the recurring
-decision signal — trim, hedge, or hold.
+decision signal: trim, hedge, or hold.
 
 ## Out of scope
 

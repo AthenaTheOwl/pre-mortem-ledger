@@ -13,7 +13,7 @@ held wins).
 
 The exercise asks: imagine it is twelve months from now and the
 position is down forty percent. What is the most likely written-out
-reason? The forty-percent figure is the anchor — large enough to force
+reason? The forty-percent figure is the anchor: large enough to force
 a real failure mode, small enough to stay credible against a
 concentrated single-name position.
 
@@ -26,7 +26,7 @@ Each failure mode carries six fields:
 | `id` | `fm-N` | Stable identifier; never reused after retirement. |
 | `title` | 4+ chars | One concrete event, not an abstraction. "Top customer cuts contract length" beats "execution risk". |
 | `narrative` | 20+ chars | Two or three sentences. Explain the mechanism, not the conclusion. |
-| `rank` | 1..N contiguous | Most likely is 1. Force a strict ranking — ties are a sign the failure modes overlap. |
+| `rank` | 1..N contiguous | Most likely is 1. Force a strict ranking. Ties are a sign the failure modes overlap. |
 | `rubric_category` | Must exist in rubric | One per failure mode. If the rubric does not name the right category, edit the rubric before the pre-mortem. |
 | `observability_triggers` | 1+ entries | The signal that, if seen, means this hypothesis is no longer hypothetical. |
 
@@ -57,7 +57,7 @@ Each `status_log` entry uses one of four statuses:
 |---|---|---|
 | `unchanged` | The trigger has not fired. | Nothing. Carry the failure mode into next month. |
 | `evidence-emerging` | Partial evidence aligned with the trigger. | Note the evidence reference. Watch closely next month. |
-| `observed` | The trigger fired. The failure mode is no longer hypothetical. | This is the decision signal — trim, hedge, or hold. |
+| `observed` | The trigger fired. The failure mode is no longer hypothetical. | This is the decision signal: trim, hedge, or hold. |
 | `retired` | Context changed enough that the mode no longer applies. | Note why in `note`. The failure mode is closed; do not re-score it. |
 
 ## The ledger row
@@ -73,10 +73,10 @@ Each monthly run also writes one row to `data/ledger/runs.jsonl`:
 
 `run_type` is one of:
 
-- `initialization` — the very first run for a new install. No prior
+- `initialization`: the very first run for a new install. No prior
   data to score against.
-- `monthly` — the recurring run.
-- `calibration` — a corrective entry that re-scores or annotates a
+- `monthly`: the recurring run.
+- `calibration`: a corrective entry that re-scores or annotates a
   prior row. Used when a `monthly` row was wrong and needs an
   override; the original row stays.
 
