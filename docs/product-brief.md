@@ -1,4 +1,4 @@
-# Product brief — Pre-Mortem Ledger
+# Product brief: Pre-Mortem Ledger
 
 ## What this decides
 
@@ -8,7 +8,7 @@ each with a concrete observability trigger. The next month, every prior
 failure mode is re-scored against new evidence. The repo answers one
 recurring question:
 
-> Has any pre-mortem trigger fired this month? If yes — trim, hedge, or hold?
+> Has any pre-mortem trigger fired this month? If yes, trim, hedge, or hold?
 
 ## Who this is for
 

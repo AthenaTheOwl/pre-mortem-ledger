@@ -10,28 +10,28 @@ repo, so the next PR can stand on a stable shape.
 
 ## Files added
 
-- `schemas/premortem.schema.json` — JSON Schema for one pre-mortem.
+- `schemas/premortem.schema.json`: JSON Schema for one pre-mortem.
   Required fields: `position`, `month`, `failure_modes[]` (min 3).
   Each failure mode requires `id`, `title`, `narrative`, `rank`,
   `observability_triggers[]` (min 1), and an append-only
   `status_log[]` (may be empty at creation).
 - `src/premortem/__init__.py`
-- `src/premortem/schema.py` — Pydantic mirror of the JSON Schema.
-- `config/positions.yaml` — one placeholder row:
+- `src/premortem/schema.py`: Pydantic mirror of the JSON Schema.
+- `config/positions.yaml`: one placeholder row:
   `{ticker: EXAMPLE, exposure_tier: concentrated, since: 2026-06}`.
-- `rubric/failure_modes.yaml` — 8-12 categories with `id`,
+- `rubric/failure_modes.yaml`: 8-12 categories with `id`,
   `name`, `description`. Categories include
   `thesis-pillar-invalidation`, `capital-allocation-regime`,
   `operating-leverage-reversal`, `sector-rotation`,
   `regulatory-hit`, `key-person`, `secondary-supply-shock`,
   `narrative-mean-reversion`.
-- `examples/premortem-EXAMPLE-2026-M07.md` — worked example
+- `examples/premortem-EXAMPLE-2026-M07.md`: worked example
   with 3 failure modes, each tagged to a rubric category, each
   with one observability trigger and an empty `status_log`.
-- `tests/test_schema.py` — round-trip tests, required-field tests,
+- `tests/test_schema.py`: round-trip tests, required-field tests,
   the `min 3 failure modes` rule, and the empty-status-log creation
   case.
-- `pyproject.toml` — `uv` + `pytest` + `pydantic` + `pyyaml` +
+- `pyproject.toml`: `uv` + `pytest` + `pydantic` + `pyyaml` +
   `jsonschema` + `ruff`.
 
 ## Files changed

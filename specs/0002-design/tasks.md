@@ -1,4 +1,4 @@
-# Spec 0002 — Tasks
+# Spec 0002: Tasks
 
 These are the units of work that landed in v0.1. The checked rows are
 the ones that ship with this cut.
@@ -26,7 +26,7 @@ the ones that ship with this cut.
       (R-PML-104).
 - [x] Write `examples/premortem-EXAMPLE-2026-M07.md` worked example.
 - [x] Write `tests/` covering schema, monthly, status-log, CLI, rubric.
-- [x] Write `scripts/voice_lint.py` (banlist only — R-PML-110 carries
+- [x] Write `scripts/voice_lint.py` (banlist only: R-PML-110 carries
       forward).
 - [x] Write `scripts/spec_check.py` (R-PML-109 reference checker
       reused for 0002).

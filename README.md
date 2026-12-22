@@ -4,9 +4,9 @@ Once a month, the largest position in the book gets asked a single rude question
 
 ## What it does
 
-A post-mortem arrives after the loss, when the only thing left to do is name it. This runs the loop in the other direction. The biggest position by exposure gets a forced pre-mortem before anything goes wrong: 3-5 ranked failure modes, each one carrying an observability trigger — a specific thing you could watch for that would mean the failure has started to move from imagined to real.
+A post-mortem arrives after the loss, when the only thing left to do is name it. This runs the loop in the other direction. The biggest position by exposure gets a forced pre-mortem before anything goes wrong: 3-5 ranked failure modes, each one carrying an observability trigger, a specific thing you could watch for that would mean the failure has started to move from imagined to real.
 
-Then the ledger keeps the receipts. Next month it revisits every open failure mode and re-scores it against what actually happened. The recurring decision it serves is narrow: did any of last month's reasons become observable enough to act on — trim, hedge, or hold? Inputs are a position list, the prior pre-mortems, and your own notes. Outputs are `premortem/<position>-<year>-Mnn.md` with the ranked modes, their triggers, and the rolling status of every claim you've made so far. Resolved positions feed back into the rubric, so the failure-mode taxonomy gets sharper each cycle instead of staying a blank form.
+Then the ledger keeps the receipts. Next month it revisits every open failure mode and re-scores it against what actually happened. The recurring decision it serves is narrow: did any of last month's reasons become observable enough to act on: trim, hedge, or hold? Inputs are a position list, the prior pre-mortems, and your own notes. Outputs are `premortem/<position>-<year>-Mnn.md` with the ranked modes, their triggers, and the rolling status of every claim you've made so far. Resolved positions feed back into the rubric, so the failure-mode taxonomy gets sharper each cycle instead of staying a blank form.
 
 ## Try it
 
@@ -36,7 +36,7 @@ ledger:
 headline: top failure mode for EXAMPLE is fm-1: Top customer renegotiates contract terms downward. nothing re-scored yet across 1 ledger run(s) -- all modes still imagined, not observed.
 ```
 
-Ranked by current read of likelihood, worst first. Every mode reads "not yet re-scored" because the ledger has exactly one run on it — the imagined column is full and the observed column is empty, which is the honest state of a pre-mortem on day one.
+Ranked by current read of likelihood, worst first. Every mode reads "not yet re-scored" because the ledger has exactly one run on it: the imagined column is full and the observed column is empty, which is the honest state of a pre-mortem on day one.
 
 ## Live demo
 
@@ -54,8 +54,8 @@ Deploy on Streamlit Cloud: repo `AthenaTheOwl/pre-mortem-ledger`, branch `main`,
 
 The book it watches over is small and concentrated, and two siblings already track the upside:
 
-- [thesis-pillar-tracker](https://github.com/AthenaTheOwl/thesis-pillar-tracker) — the standing case for why each position is held.
-- [earnings-pillar-diff](https://github.com/AthenaTheOwl/earnings-pillar-diff) — what each earnings call did to that case.
+- [thesis-pillar-tracker](https://github.com/AthenaTheOwl/thesis-pillar-tracker): the standing case for why each position is held.
+- [earnings-pillar-diff](https://github.com/AthenaTheOwl/earnings-pillar-diff): what each earnings call did to that case.
 
 This is the missing third loop: the one that names the failure paths out loud before they show up in the price.
 

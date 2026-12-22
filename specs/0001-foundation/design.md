@@ -1,4 +1,4 @@
-# Spec 0001 — Design
+# Spec 0001: Design
 
 ## Shape
 
@@ -52,10 +52,10 @@ non-Python readers (TypeScript, jq) can validate the same files.
 Each failure mode owns its own append-only `status_log[]`. An entry is
 `{month, status, evidence_ref, note}`. `status` is one of:
 
-- `unchanged` — observability trigger has not fired.
-- `evidence-emerging` — partial evidence aligned with the trigger.
-- `observed` — trigger fired; failure mode is no longer hypothetical.
-- `retired` — context changed enough that the mode no longer applies.
+- `unchanged`: observability trigger has not fired.
+- `evidence-emerging`: partial evidence aligned with the trigger.
+- `observed`: trigger fired; failure mode is no longer hypothetical.
+- `retired`: context changed enough that the mode no longer applies.
 
 `observed` is the status that signals the recurring decision: trim,
 hedge, or hold.

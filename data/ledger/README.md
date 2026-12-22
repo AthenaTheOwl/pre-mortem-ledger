@@ -3,8 +3,8 @@
 Append-only record of monthly scoring / calibration runs. One row per
 run. Two formats kept in lockstep:
 
-- `runs.jsonl` — one JSON object per line. Programmatic source of truth.
-- `<month>.md` — human-readable companion for the row. Optional but
+- `runs.jsonl`: one JSON object per line. Programmatic source of truth.
+- `<month>.md`: human-readable companion for the row. Optional but
   encouraged for runs that record narrative decisions.
 
 ## Schema
